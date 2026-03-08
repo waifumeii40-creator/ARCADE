@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VOID ARCADE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+  <div class="logo">VOID <span>ARCADE</span></div>
+  <div class="tagline">// INSERT SOUL TO PLAY //</div>
+  <div class="score-bar">
+    <div>SESSIONS: <span id="sessions">000</span></div>
+    <div>TOTAL SCORE: <span id="total-score">000000</span></div>
+    <div>STATUS: <span id="status">ONLINE</span></div>
+  </div>
+</header>
+
+<div class="arcade-hall">
+
+  <!-- GAME 1: SNAKE -->
+  <div class="cabinet" id="cabinet-snake">
+    <div class="cabinet-header">
+      <div class="cabinet-title">SERPENT ZERO</div>
+      <div class="cabinet-tag">CLASSIC</div>
+    </div>
+    <div style="position:relative;">
+      <canvas id="snake-canvas" width="320" height="320"></canvas>
+      <div class="overlay" id="snake-overlay">
+        <div class="overlay-title" id="snake-go-text">SERPENT ZERO</div>
+        <div class="overlay-score" id="snake-final">SCORE: 000</div>
+        <button class="btn-play" onclick="startSnake()">[ PLAY ]</button>
+      </div>
+    </div>
+    <div class="cabinet-footer">
+      <div class="controls">ARROWS / WASD</div>
+      <div>SCORE: <span id="snake-score">000</span></div>
+      <div class="hi-score">HI: <span id="snake-hi">000</span></div>
+    </div>
+  </div>
+
+  <!-- GAME 2: DODGE -->
+  <div class="cabinet" id="cabinet-dodge">
+    <div class="cabinet-header">
+      <div class="cabinet-title">VOID RUNNER</div>
+      <div class="cabinet-tag">SURVIVAL</div>
+    </div>
+    <div style="position:relative;">
+      <canvas id="dodge-canvas" width="320" height="320"></canvas>
+      <div class="overlay" id="dodge-overlay">
+        <div class="overlay-title" id="dodge-go-text">VOID RUNNER</div>
+        <div class="overlay-score" id="dodge-final">SURVIVE AS LONG AS YOU CAN</div>
+        <button class="btn-play" onclick="startDodge()">[ PLAY ]</button>
+      </div>
+    </div>
+    <div class="cabinet-footer">
+      <div class="controls">MOUSE / TOUCH</div>
+      <div>TIME: <span id="dodge-score">0.0s</span></div>
+      <div class="hi-score">HI: <span id="dodge-hi">0.0s</span></div>
+    </div>
+  </div>
+
+  <!-- GAME 3: BREAKOUT -->
+  <div class="cabinet" id="cabinet-break">
+    <div class="cabinet-header">
+      <div class="cabinet-title">SHATTERSPHERE</div>
+      <div class="cabinet-tag">BREAKER</div>
+    </div>
+    <div style="position:relative;">
+      <canvas id="break-canvas" width="320" height="320"></canvas>
+      <div class="overlay" id="break-overlay">
+        <div class="overlay-title" id="break-go-text">SHATTERSPHERE</div>
+        <div class="overlay-score" id="break-final">DESTROY EVERYTHING</div>
+        <button class="btn-play" onclick="startBreak()">[ PLAY ]</button>
+      </div>
+    </div>
+    <div class="cabinet-footer">
+      <div class="controls">MOUSE / ARROWS</div>
+      <div>SCORE: <span id="break-score">000</span></div>
+      <div class="hi-score">HI: <span id="break-hi">000</span></div>
+    </div>
+  </div>
+
+</div>
+
+<footer>VOID ARCADE &copy; 2026 &mdash; ALL SOULS ABSORBED &mdash; PLAY RESPONSIBLY</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
